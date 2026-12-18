@@ -1,0 +1,6 @@
+﻿etudiant,famille,representation,modele,accuracy,acc_std,f1_macro,f1_std,f1_oov_eleve,f1_type,corpus,protocole
+3,Word2Vec,Word2Vec,DecisionTree,0.8989765367275006,0.03910842636559917,0.8988156543612915,0.039139935037159825,,pondéré,voyages / contes_enfants (63 livres),"CV 5 plis groupée par livre, segments de 300 mots"
+3,Word2Vec,Word2Vec,KNN,0.9147628573073894,0.0300202498905854,0.9128113172230305,0.03163795322140423,,pondéré,voyages / contes_enfants (63 livres),"CV 5 plis groupée par livre, segments de 300 mots"
+3,Word2Vec,Word2Vec,LogisticRegression,0.9034281831293407,0.05651399405749662,0.903901562762983,0.05557380252184222,,pondéré,voyages / contes_enfants (63 livres),"CV 5 plis groupée par livre, segments de 300 mots"
+3,Word2Vec,Word2Vec,RandomForest,0.938446496950171,0.03661924516601904,0.9386317347360883,0.03619175946914717,,pondéré,voyages / contes_enfants (63 livres),"CV 5 plis groupée par livre, segments de 300 mots"
+3,Word2Vec,Word2Vec,SVM,0.9327624465130819,0.05264783556451324,0.9331085273970905,0.05185578479453052,,pondéré,voyages / contes_enfants (63 livres),"CV 5 plis groupée par livre, segments de 300 mots"

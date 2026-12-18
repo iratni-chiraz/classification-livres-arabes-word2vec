@@ -1,0 +1,6 @@
+representation,classifieur,precision,rappel,f1,accuracy
+count,SVM,99.01,98.72,98.86,98.87
+count,DT,87.61,86.63,86.97,87.3
+count,RF,97.6,96.94,97.21,97.27
+count,KNN,80.31,74.43,70.56,71.38
+count,LR,98.74,98.36,98.53,98.55
